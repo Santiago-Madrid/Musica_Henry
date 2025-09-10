@@ -1,38 +1,138 @@
-*{
-    box-sizing: border-box;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.cabeza{
-    display: flex;
-    background-color: rgb(0, 197, 197);
-    background-image: url(../assets/images/images/angel.jpg);
-    background-size: cover;         
-    background-position: center;    
-    width: 100vw;     
-    height: 1000px;
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
 }
 
-.titulo{
-    position: absolute;
-    top: 50%;               
-    left: 50%;
-    transform: translate(-30%, -90%);
-    text-align: center;
-    color: #fff;
-    font-size: 1200%;
-    font-family: Arial, Helvetica, sans-serif;
+.cabeza {
+  height: 900px;
+  background: url("../assets/images/images/angel.jpg") ;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
 }
 
-.cantante1{
-    margin-top: 100px;
-    margin-left: 55%;
-    width: 50%;
-    height: 100%;
-}
-
-.musica{
-    color: crimson;
+.cabeza h1 {
+  font-size: 60px;
+  color: white;
+  text-transform: uppercase;
 }
 
 
+.seccion1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.seccion1 .texto {
+  width: 50%;
+}
+
+.seccion1 .imagen {
+  width: 40%;
+}
+
+.seccion1 img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+
+.seccion2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+.seccion2 .texto {
+  width: 50%;
+}
+
+.seccion2 .imagen2 {
+  width: 40%;
+}
+
+.seccion2 img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.seccion3 {
+  height: 400px;
+  background: url("../assets/images/images/raptis.png");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.seccion3 .letraF {
+  padding: 60px;
+  border-radius: 10px;
+  margin-left: 60%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+.letraG {
+  color: #e91e63;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #e91e63;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.boton:hover {
+  background: #c2185b;
+}
+
+
+.pie {
+  background: #ff3366;
+  color: white;
+  padding: 30px;
+}
+
+.pie .link {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.pie h4 {
+  margin-bottom: 10px;
+}
+
+.pie ul {
+  list-style: none;
+}
+
+.pie li {
+  margin-bottom: 5px;
+}
+
+.fin {
+  text-align: center;
+  font-size: 14px;
+}
